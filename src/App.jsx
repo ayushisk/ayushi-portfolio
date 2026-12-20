@@ -12,7 +12,7 @@ import Certifications from "./components/Certifications/Certifications";
 
 const App = () => {
   return (
-    <div className="bg-[#050414]">
+<div className="bg-[#050414] overflow-x-hidden w-full">
 
        <BlurBlob position={{ top: '35%', left: '20%' }} size={{ width: '30%', height: '40%' }} />
 
