@@ -256,7 +256,7 @@ export const projects = [
     "WebGL",
     ],
     github: "",
-    webapp: "https://taj-groups.vercel.app/",
+    webapp: "https://hotel-taj-groups.vercel.app/",
   },
   {
     id: 8,
