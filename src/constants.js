@@ -33,10 +33,12 @@ import vercelLogo from './assets/tech_logo/vercel.png';
 import jwt from './assets/tech_logo/jwt1.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
 
+
 // Experience Section Logo's
 import pearl from './assets/company_logo/pearl.png';
 import NIELIT from './assets/company_logo/NIELIT.png';
 import gigflowwLogo from './assets/company_logo/gigflow.png';
+import creatara from './assets/company_logo/creatara.jpg';
 
 // Education Section Logo's
 import devbhoomiLogo from './assets/education_logo/rit.png';
@@ -52,6 +54,7 @@ import loading from "./assets/project/loading.gif"
 import xploorezeImage from "./assets/project/xploorezeImage.png"
 import beingBrandImage from "./assets/project/beingBrandImage.png"
 import bonfireImage from "./assets/project/bonfire.png"
+import tavAiImage from "./assets/project/tavai.png"
 import world from "./assets/project/world.png"
 // import bonfireImage from "./assets/project/safarWanderlustImage.png"
 import portfolio from './assets/work_logo/portfolio.png';
@@ -140,6 +143,24 @@ export const SkillsInfo = [
 export const experiences = [
   {
     id: 0,
+    img: creatara, // Add Creatara company image
+    role: "Full Stack Developer",
+    company: "Creatara",
+    date: "Aug 2026 - Present",
+    desc: "Working on developing modern website applications with a focus on immersive 3D web experiences, interactive UI, and dynamic animations. Building responsive and visually engaging websites by integrating 3D elements with frontend technologies and optimizing performance for seamless user experiences.",
+    skills: [
+      "React",
+      "Next JS",
+      "JavaScript",
+      "Three.js",
+      "React Three Fiber",
+      "GSAP",
+      "3D Web Development",
+      "Tailwind CSS",
+    ],
+  },
+  {
+    id: 1,
     img: pearl,
     role: "Mern Stack Developer",
     company: "Pearl Organisation",
@@ -158,7 +179,7 @@ export const experiences = [
     ],
   },
   {
-    id: 1,
+    id: 2,
     img: NIELIT,
     role: "Full Stack Intern",
     company: "NIELIT Ministry of Electronics and Information Technology, Government of India",
@@ -216,6 +237,16 @@ export const education = [
 
 
 export const projects = [
+  {
+    id: 8,
+    title: "TAV-AI – Firewall for AI Agents",
+    description:
+      "Built a full-stack semantic firewall that sits between enterprise AI agents and their data, blocking prompt injection, PII leaks and unauthorized tool calls before they execute. Developed a risk-scoring engine with policy-based allow, flag, redact and block decisions, an OpenAI-compatible proxy gateway, API-key management, and a live threat dashboard with Slack and webhook alerts.",
+    image: tavAiImage,
+    tags: ["Next.js", "Node.js", "MongoDB", "AI Security", "Server-Sent Events"],
+    github: "https://github.com/ayushisk/TAV-AI",
+    webapp: "https://tavai-pi.vercel.app/",
+  },
   {
     id: 0,
     title: "Bonfire – Enterprise Hotel Booking Platform",
@@ -299,6 +330,15 @@ export const projects = [
 ];
 
 export const certifications = [
+  {
+  id: 0,
+  title: "Develop Generative AI Applications",
+  issuer: "IBM",
+  date: "December 2026",
+  img: "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
+  desc: "Earned IBM certification demonstrating knowledge and practical skills in developing Generative AI applications.",
+  credentialId: "1RELIZPB9OBQ",
+},
   {
     id: 1,
     title: "Certified Information Technology Specialist",
