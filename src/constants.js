@@ -238,6 +238,26 @@ export const education = [
 
 export const projects = [
   {
+  id: 9,
+  title: "Hotel Taj Groups",
+  description:
+    "Developed a premium multi-purpose hotel and investment website for Hotel Taj Nathia Gali and Hotel Taj Ladakh. Implemented immersive 3D terrain visualization and interactive WebGL experiences using Three.js and React Three Fiber. Built cinematic scrolling animations with GSAP ScrollTrigger and Lenis, reusable data-driven page templates, responsive interfaces, enquiry forms, and multi-zone architecture integrating separate hotel booking and investor applications.",
+  image: hotelTajImage,
+  tags: [
+    "Next.js 16",
+    "React 19",
+    "TypeScript",
+    "Three.js",
+    "React Three Fiber",
+    "GSAP",
+    "Lenis",
+    "Tailwind CSS",
+    "WebGL",
+    ],
+    github: "",
+    webapp: "https://taj-groups.vercel.app/",
+  },
+  {
     id: 8,
     title: "TAV-AI – Firewall for AI Agents",
     description:
